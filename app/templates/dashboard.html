@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Analytics Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Placement Analytics Dashboard</h1>
+
+    <img src="{{ url_for('static', filename='images/placement_distribution.png') }}" width="100%">
+
+    <br><br>
+
+    <img src="{{ url_for('static', filename='images/cgpa_impact.png') }}" width="100%">
+
+    <br><br>
+
+    <img src="{{ url_for('static', filename='images/aptitude_impact.png') }}" width="100%">
+
+    <br><br>
+
+    <img src="{{ url_for('static', filename='images/internship_impact.png') }}" width="100%">
+
+    <br><br>
+
+    <img src="{{ url_for('static', filename='images/heatmap.png') }}" width="100%">
+
+<a href="/">
+    <button class="back-btn">Back to Home</button>
+</a>
+
+</div>
+
+</body>
+
+</html>

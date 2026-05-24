@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Prediction Result</h1>
+
+    {% if prediction == "Placed" %}
+        <div class="result placed">
+            Congratulations! You are likely to be Placed.
+        </div>
+    {% else %}
+        <div class="result notplaced">
+            You may need improvement for placement opportunities.
+        </div>
+    {% endif %}
+
+    <br>
+
+    <a href="/predict">
+        <button>Try Again</button>
+    </a>
+
+</div>
+
+</body>
+</html>
