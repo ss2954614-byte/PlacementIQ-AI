@@ -1,5 +1,5 @@
 placement/
 __pycache__/
+screenshots/
 *.pyc
 .env
-screenshots/
