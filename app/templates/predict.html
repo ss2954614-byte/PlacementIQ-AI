@@ -13,34 +13,223 @@
 
 <form action="/result" method="POST">
 
-    <input type="number" step="0.01" name="cgpa" placeholder="CGPA" required>
+    <!-- CGPA -->
+    <div class="form-group">
+        <label>
+            CGPA
+            <div class="tooltip">?
+                <span class="tooltiptext">
+                    Enter CGPA between 0 and 10.
+                    Example: 8.4
+                </span>
+            </div>
+        </label>
 
-    <input type="number" name="internships" placeholder="Internships" required>
+        <input
+            type="number"
+            step="0.01"
+            name="cgpa"
+            placeholder="Enter CGPA"
+            min="0"
+            max="10"
+            required
+        >
+    </div>
 
-    <input type="number" name="projects" placeholder="Projects" required>
+    <!-- Internships -->
+    <div class="form-group">
+        <label>
+            Internships
+            <div class="tooltip">?
+                <span class="tooltiptext">
+                    Number of completed internships.
+                    Range: 0 to 10
+                </span>
+            </div>
+        </label>
 
-    <input type="number" name="workshops" placeholder="Workshops/Certifications" required>
+        <input
+            type="number"
+            name="internships"
+            placeholder="Enter Internship Count"
+            min="0"
+            max="10"
+            required
+        >
+    </div>
 
-    <input type="number" name="aptitude" placeholder="Aptitude Test Score" required>
+    <!-- Projects -->
+    <div class="form-group">
+        <label>
+            Projects
+            <div class="tooltip">?
+                <span class="tooltiptext">
+                    Total academic/personal projects.
+                    Range: 0 to 20
+                </span>
+            </div>
+        </label>
 
-    <input type="number" step="0.1" name="softskills" placeholder="Soft Skills Rating" required>
+        <input
+            type="number"
+            name="projects"
+            placeholder="Enter Projects Count"
+            min="0"
+            max="20"
+            required
+        >
+    </div>
 
-    <select name="extracurricular">
-        <option value="" disabled selected>Select Extracurricular Activities</option>
-        <option value="1">Yes</option>
-        <option value="0">No</option>
-    <select name="extracurricular" required>
+    <!-- Workshops -->
+    <div class="form-group">
+        <label>
+            Workshops / Certifications
+            <div class="tooltip">?
+                <span class="tooltiptext">
+                    Enter number of workshops or certifications.
+                    Range: 0 to 20
+                </span>
+            </div>
+        </label>
 
+        <input
+            type="number"
+            name="workshops"
+            placeholder="Enter Workshops Count"
+            min="0"
+            max="20"
+            required
+        >
+    </div>
 
-    <select name="training">
-        <option value="" disabled selected>Select Placement Training</option>
-        <option value="1">Yes</option>
-        <option value="0">No</option>
-    <select name="training" required>
+    <!-- Aptitude -->
+    <div class="form-group">
+        <label>
+            Aptitude Score
+            <div class="tooltip">?
+                <span class="tooltiptext">
+                    Aptitude test score out of 100.
+                    a person's natural ability to learn, think logically, and solve problems.
+                </span>
+            </div>
+        </label>
 
-    <input type="number" step="0.01" name="ssc" placeholder="SSC Marks" required>
+        <input
+            type="number"
+            name="aptitude"
+            placeholder="Enter Aptitude Score"
+            min="0"
+            max="100"
+            required
+        >
+    </div>
 
-    <input type="number" step="0.01" name="hsc" placeholder="HSC Marks" required>
+    <!-- Soft Skills -->
+    <div class="form-group">
+        <label>
+            Soft Skills Rating
+            <div class="tooltip">?
+                <span class="tooltiptext">
+                    Rate communication and personality skills.
+                    Range: 0.0 to 5.0
+                </span>
+            </div>
+        </label>
+
+        <input
+            type="number"
+            step="0.1"
+            name="softskills"
+            placeholder="Enter Soft Skills Rating"
+            min="0"
+            max="5"
+            required
+        >
+    </div>
+
+    <!-- Extracurricular -->
+    <div class="form-group">
+        <label>
+            Extracurricular Activities
+            <div class="tooltip">?
+                <span class="tooltiptext">
+                    Participation in sports, clubs, events, etc.
+                </span>
+            </div>
+        </label>
+
+        <select name="extracurricular" required>
+            <option value="" disabled selected>Select Option</option>
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+    </div>
+
+    <!-- Training -->
+    <div class="form-group">
+        <label>
+            Placement Training
+            <div class="tooltip">?
+                <span class="tooltiptext">
+                    Have you attended placement training programs?
+                </span>
+            </div>
+        </label>
+
+        <select name="training" required>
+            <option value="" disabled selected>Select Option</option>
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+    </div>
+
+    <!-- SSC -->
+    <div class="form-group">
+        <label>
+            SSC Marks
+            <div class="tooltip">?
+                <span class="tooltiptext">
+                    Enter 10th percentage marks.
+                    Secondary School Certificate (Class 10th).
+                    Range: 0 to 100
+                </span>
+            </div>
+        </label>
+
+        <input
+            type="number"
+            step="0.01"
+            name="ssc"
+            placeholder="Enter SSC Marks"
+            min="0"
+            max="100"
+            required
+        >
+    </div>
+
+    <!-- HSC -->
+    <div class="form-group">
+        <label>
+            HSC Marks
+            <div class="tooltip">?
+                <span class="tooltiptext">
+                    Enter 12th percentage marks.
+                    Higher Secondary Certificate (Class 12th).
+                    Range: 0 to 100
+                </span>
+            </div>
+        </label>
+
+        <input
+            type="number"
+            step="0.01"
+            name="hsc"
+            placeholder="Enter HSC Marks"
+            min="0"
+            max="100"
+            required
+        >
+    </div>
 
     <button type="submit">Predict Placement</button>
 

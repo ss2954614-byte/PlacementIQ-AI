@@ -9,25 +9,59 @@
 
 <div class="container">
 
-    <h1>Prediction Result</h1>
+{% if prediction == "Placed" %}
 
-    {% if prediction == "Placed" %}
-        <div class="result placed">
-            Congratulations! You are likely to be Placed.
+    <div class="result-card placed">
+
+        {% if design == 1 %}
+            <div class="result-icon">🎉</div>
+        {% elif design == 2 %}
+            <div class="result-icon">🚀</div>
+        {% elif design == 3 %}
+            <div class="result-icon">🏆</div>
+        {% else %}
+            <div class="result-icon">✅</div>
+        {% endif %}
+
+        <h2>Congratulations!</h2>
+
+        <p>
+            You are highly likely to be placed successfully.
+        </p>
+
+    </div>
+
+{% else %}
+
+    <div class="result-card notplaced">
+    
+            {% if design == 1 %}
+                <div class="result-icon">📘</div>
+            {% elif design == 2 %}
+                <div class="result-icon">💡</div>
+            {% elif design == 3 %}
+                <div class="result-icon">📈</div>
+            {% else %}
+                <div class="result-icon">⚡</div>
+            {% endif %}
+    
+            <h2>Keep Improving</h2>
+    
+            <p>
+                Focus on skills, aptitude, and training to improve placement chances.
+            </p>
+    
         </div>
-    {% else %}
-        <div class="result notplaced">
-            You may need improvement for placement opportunities.
-        </div>
+    
     {% endif %}
-
+    
     <br>
-
+    
     <a href="/predict">
         <button>Try Again</button>
     </a>
-
-</div>
+    
+    </div>
 
 </body>
 </html>

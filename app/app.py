@@ -1,6 +1,7 @@
 from flask import Flask, render_template, request
 import joblib
 import numpy as np
+import random
 # import mysql.connector
 
 app = Flask(__name__)
@@ -95,7 +96,13 @@ def result():
     # db.commit()
 
 
-    return render_template('result.html', prediction=result)
+    design = random.randint(1,4)
+
+    return render_template(
+        'result.html',
+        prediction=result,
+        design=design
+    )
 
 # @app.route('/history')
 # def history():
