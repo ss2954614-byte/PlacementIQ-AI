@@ -6,9 +6,7 @@ import numpy as np
 app = Flask(__name__)
 
 # Load trained model
-model = joblib.load(
-    r'C:\Users\ss295\Desktop\desktop\Data Science\Projects\PlacementIQ — AI-Powered Placement & Salary Prediction System\model\placement_model.pkl'
-)
+model = joblib.load('model/placement_model.pkl')
 
 @app.route('/')
 def home():
