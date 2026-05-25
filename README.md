@@ -85,25 +85,27 @@ https://github.com/ss2954614-byte/PlacementIQ-AI
 
 ## Home Page
 
-![Home](screenshots/home.png)
+![Home](screenshots/Home page.png)
 
 ---
 
 ## Prediction Page
 
-![Prediction](screenshots/predict.png)
+![Prediction](screenshots/Prediction page.png)
 
 ---
 
 ## Analytics Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard page.png)
 
 ---
 
 ## Result Page
 
-![Result](screenshots/result.png)
+![Result](screenshots/Result page on placed.png)
+
+![Result](screenshots/Result page on fail.png)
 
 ---
 
